@@ -14,7 +14,7 @@ export const useTours = (params?: any) => {
     const fetchTours = async () => {
       try {
         setIsLoading(true);
-        const response = await fetch('http://localhost:8000/api/v1/tours/tours/');
+        const response = await fetch('http://167.235.140.125:8000/api/v1/tours/tours/');
         if (response.ok) {
           const data = await response.json();
           setTours(data.results || []);
@@ -43,7 +43,7 @@ export const useTourDetail = (slug: string) => {
     const fetchTour = async () => {
       try {
         setIsLoading(true);
-        const response = await fetch(`http://localhost:8000/api/v1/tours/tours/${slug}/`);
+        const response = await fetch(`http://167.235.140.125:8000/api/v1/tours/tours/${slug}/`);
         if (response.ok) {
           const data = await response.json();
           setTour(data);
@@ -74,7 +74,7 @@ export const useTourCategories = () => {
     const fetchCategories = async () => {
       try {
         setIsLoading(true);
-        const response = await fetch('http://localhost:8000/api/v1/tours/categories/');
+        const response = await fetch('http://167.235.140.125:8000/api/v1/tours/categories/');
         if (response.ok) {
           const data = await response.json();
           setCategories(data);

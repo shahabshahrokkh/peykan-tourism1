@@ -88,7 +88,7 @@ export default function CartPage() {
           throw new Error('No authentication token found');
         }
         
-        const response = await fetch(`http://localhost:8000/api/v1/cart/items/${itemId}/update/`, {
+        const response = await fetch(`http://167.235.140.125:8000/api/v1/cart/items/${itemId}/update/`, {
           method: 'PATCH',
           headers: {
             'Content-Type': 'application/json',

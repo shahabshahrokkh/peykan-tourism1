@@ -200,7 +200,7 @@ export default function TourDetailPage() {
     const fetchTour = async () => {
       try {
         setIsLoading(true);
-        const response = await fetch(`http://localhost:8000/api/v1/tours/${slug}/`);
+        const response = await fetch(`http://167.235.140.125:8000/api/v1/tours/${slug}/`);
         if (response.ok) {
           const data = await response.json();
           setTour(data);
@@ -365,7 +365,7 @@ export default function TourDetailPage() {
         return;
       }
 
-      const response = await fetch('http://localhost:8000/api/v1/cart/add/', {
+              const response = await fetch('http://167.235.140.125:8000/api/v1/cart/add/', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

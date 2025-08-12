@@ -60,7 +60,7 @@ export default function ToursListPage() {
     const fetchTours = async () => {
       try {
         setIsLoading(true);
-        const response = await fetch('http://localhost:8000/api/v1/tours/tours/');
+        const response = await fetch('http://167.235.140.125:8000/api/v1/tours/tours/');
         if (response.ok) {
           const data = await response.json();
           // Enhance tour data with mock information for better display

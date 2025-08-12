@@ -117,7 +117,7 @@ export function UnifiedCartProvider({ children }: { children: ReactNode }) {
         return;
       }
 
-      const response = await fetch('http://localhost:8000/api/v1/cart/', {
+      const response = await fetch('http://167.235.140.125:8000/api/v1/cart/', {
         headers: {
           'Authorization': `Bearer ${token}`,
           'Content-Type': 'application/json',
@@ -204,7 +204,7 @@ export function UnifiedCartProvider({ children }: { children: ReactNode }) {
           return { success: false, error: 'No authentication token' };
         }
 
-        const response = await fetch('http://localhost:8000/api/v1/cart/add/', {
+        const response = await fetch('http://167.235.140.125:8000/api/v1/cart/add/', {
           method: 'POST',
           headers: {
             'Authorization': `Bearer ${token}`,
@@ -286,7 +286,7 @@ export function UnifiedCartProvider({ children }: { children: ReactNode }) {
           return { success: false, error: 'No authentication token' };
         }
 
-        const response = await fetch(`http://localhost:8000/api/v1/cart/items/${id}/`, {
+        const response = await fetch(`http://167.235.140.125:8000/api/v1/cart/items/${id}/`, {
           method: 'PATCH',
           headers: {
             'Authorization': `Bearer ${token}`,
@@ -337,7 +337,7 @@ export function UnifiedCartProvider({ children }: { children: ReactNode }) {
           return { success: false, error: 'No authentication token' };
         }
 
-        const response = await fetch(`http://localhost:8000/api/v1/cart/items/${id}/`, {
+        const response = await fetch(`http://167.235.140.125:8000/api/v1/cart/items/${id}/`, {
           method: 'DELETE',
           headers: {
             'Authorization': `Bearer ${token}`,
@@ -376,7 +376,7 @@ export function UnifiedCartProvider({ children }: { children: ReactNode }) {
           return { success: false, error: 'No authentication token' };
         }
 
-        const response = await fetch('http://localhost:8000/api/v1/cart/clear/', {
+        const response = await fetch('http://167.235.140.125:8000/api/v1/cart/clear/', {
           method: 'DELETE',
           headers: {
             'Authorization': `Bearer ${token}`,

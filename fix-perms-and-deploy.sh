@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 set -e
 
+
 echo "=== Starting comprehensive permission fix and deployment process ==="
 
 # Navigate to project directory
@@ -65,3 +66,4 @@ echo "  Frontend: docker-compose -f docker-compose.production.yml logs -f fronte
 echo "  Nginx: docker-compose -f docker-compose.production.yml logs -f nginx"
 echo ""
 echo "To check container status: docker-compose -f docker-compose.production.yml ps" 
+

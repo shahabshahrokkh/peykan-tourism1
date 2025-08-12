@@ -4,6 +4,7 @@ URL configuration for Peykan Tourism Ecommerce Platform.
 
 from django.contrib import admin
 from django.urls import path, include
+from django.http import JsonResponse
 from django.conf import settings
 from django.conf.urls.static import static
 from django.http import JsonResponse
@@ -19,6 +20,13 @@ def health_check(request):
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    # Lightweight health endpoint for uptime checks
+    path('api/health', lambda request: JsonResponse({
+        'status': 'ok'
+    })),
+    path('api/v1/health', lambda request: JsonResponse({
+        'status': 'ok'
+    })),
     
     # Health check endpoint
     path('api/v1/health/', health_check, name='health_check'),

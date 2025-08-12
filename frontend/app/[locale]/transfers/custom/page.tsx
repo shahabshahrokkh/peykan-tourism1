@@ -156,7 +156,7 @@ const VehiclePriceCard: React.FC<VehiclePriceCardProps> = ({ vehicle, origin, de
       
       setIsLoading(true);
       try {
-        const response = await fetch('http://localhost:8000/api/v1/transfers/routes/calculate_price_public/', {
+        const response = await fetch('http://167.235.140.125:8000/api/v1/transfers/routes/calculate_price_public/', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
